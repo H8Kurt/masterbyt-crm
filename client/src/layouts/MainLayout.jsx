@@ -32,6 +32,9 @@ function MainLayout({ children }) {
                     <Link className="nav-link text-white" to="/kanban">
                         📋 Канбан
                     </Link>
+                     <Link className="nav-link text-white" to="/users">
+                        📋 Сотрудники
+                    </Link>
 
                 </nav>
 
